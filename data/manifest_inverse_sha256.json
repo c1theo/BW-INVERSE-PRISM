@@ -1,0 +1,62 @@
+{
+  "Structural_FEM_Beam": {
+    "file": "data/Structural_FEM_Beam.npz",
+    "bytes": 148837,
+    "sha256": "e21350989b15060ecb9a47fd7e224c0a86ec450fe44fd4def90ea6cb65c18381",
+    "p_dim": 10,
+    "n_obs": 23,
+    "n_test_total": 60,
+    "n_cal_total": 45,
+    "n_mlp_train": 400
+  },
+  "Nonlinear_Heat_Transfer": {
+    "file": "data/Nonlinear_Heat_Transfer.npz",
+    "bytes": 206236,
+    "sha256": "c5b6d643a18252b5e4fc8bf4bb569ddf8e5d8fac13c1e68cf048ebb791caa4e9",
+    "p_dim": 4,
+    "n_obs": 40,
+    "n_test_total": 60,
+    "n_cal_total": 45,
+    "n_mlp_train": 400
+  },
+  "Stiff_Chemical_Kinetics": {
+    "file": "data/Stiff_Chemical_Kinetics.npz",
+    "bytes": 253607,
+    "sha256": "102921c7fabd427f4f9fffe48ce7b5fe8664fcdaf22fb32345025b5bdce6bdb9",
+    "p_dim": 4,
+    "n_obs": 51,
+    "n_test_total": 60,
+    "n_cal_total": 45,
+    "n_mlp_train": 400
+  },
+  "MultiDOF_Vibration": {
+    "file": "data/MultiDOF_Vibration.npz",
+    "bytes": 811375,
+    "sha256": "701935a794100fc4222edcc3ec84a64caa16bf11ddaa001ce93138fe0694f6cb",
+    "p_dim": 6,
+    "n_obs": 168,
+    "n_test_total": 60,
+    "n_cal_total": 45,
+    "n_mlp_train": 400
+  },
+  "Porous_Darcy_2D": {
+    "file": "data/Porous_Darcy_2D.npz",
+    "bytes": 127598,
+    "sha256": "132f18c6ac9e6a5e7db4c917171a65c41ed5381e87ae3f37dd0e689147c08a5e",
+    "p_dim": 8,
+    "n_obs": 20,
+    "n_test_total": 60,
+    "n_cal_total": 45,
+    "n_mlp_train": 400
+  },
+  "Nonlinear_RLC_Circuit": {
+    "file": "data/Nonlinear_RLC_Circuit.npz",
+    "bytes": 400859,
+    "sha256": "6f48849eae25a45af91b4fc31e8d24b6a14bc4ff2a2446ab39b3ebbe5d0aa4d0",
+    "p_dim": 5,
+    "n_obs": 80,
+    "n_test_total": 60,
+    "n_cal_total": 45,
+    "n_mlp_train": 400
+  }
+}
